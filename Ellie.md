@@ -4,8 +4,8 @@ Ellie is a neutral mob. She was introduced in version 0.4.5 of the Mod.
 ## Spawn
 Ellie can be spawned by by placing 2 Iron Blocks, 2 Soul Torches, and 1 Jack-O-Lantern in this formation:<br><img src="https://github.com/TheMageBoy/Neuro21-Minecraft-Mod-Public/blob/main/mod_assets/recipes/golem/ellie_golem.png" width="100">
 ## Drops
-- Spectacles
-- Raw Cod or Salmon (0-3) <sup>+1 Max</sup>/<sub>Looting Lv.</sub>
+- Iron Ingot (0-3) <sup>+1 Max</sup>/<sub>Looting Lv.</sub>
+- Soul Torch (2)
 
 ## Behaviors
 Ellie will wander around randomly. She cannot float, so keep her away from water.
