@@ -4,9 +4,7 @@ Banana Rum is a drink item. They stack up to 64. They were introduced in version
 
 ## Obtaining
 
-Ancient City Chests (10% in stacks of 1)
-
-A Dr. Pepper can be fermented using 2 Bananas, 2 Sugar Cane, and a Tankard as a container<br>
+Banana Rum can be fermented using 2 Bananas, 2 Sugar Cane, and a Tankard as a container<br>
 <img src="https://github.com/TheMageBoy/Neuro21-Minecraft-Mod-Public/blob/main/mod_assets/recipes/fermenting/banana_rum.png" width="248">
 
 ## Uses
