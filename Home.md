@@ -1,5 +1,6 @@
 This will serve as public documentation of the Neuro21 Mod - Continued
 
-Items
+# List of Wiki Pages
+* [Items](https://github.com/TheMageBoy/Neuro21-Minecraft-Mod-Public/wiki/Items)
 
-Mobs
+* Mobs
