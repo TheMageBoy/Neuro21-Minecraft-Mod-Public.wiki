@@ -1,6 +1,6 @@
 <img src="https://github.com/TheMageBoy/Neuro21-Minecraft-Mod-Public/blob/main/mod_assets/items/programming_socks.png" width="48">
 
-Programming Socks is a an armor item. It goes in the leggings slot. It stacks up to 64. It was introduced in version 0.4.4 of the Mod.
+Programming Socks is a an armor item. It goes in the boots slot. It stacks up to 64. It was introduced in version 0.4.4 of the Mod.
 
 ## Obtaining
 
