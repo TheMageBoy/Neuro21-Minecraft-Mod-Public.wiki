@@ -13,3 +13,5 @@ A Dr. Pepper can be fermented using 1 Cocoa Bean, 1 Nether Wart, 1 Sugar, 1 Buck
 When drank, it grants 0 Hunger and mistakenly grants 0 Hunger Saturation. It has an 80% chance to grant the 'Hunger' effect for 30 seconds. A Tin Can is returned after being drank.
 
 Can be used on a Mooshroom to Convert it into a Crelly. A Tin Can is returned after this interaction.
+
+When held in hand, nearby Crelly will follow the Player.
