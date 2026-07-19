@@ -1,8 +1,8 @@
 This will serve as public documentation of the Neuro21 Mod - Continued
 
 # Sections
-## Items
 
+## Items
 * [Banana](https://github.com/TheMageBoy/Neuro21-Minecraft-Mod-Public/wiki/Banana)
 * [Banana Rum](https://github.com/TheMageBoy/Neuro21-Minecraft-Mod-Public/wiki/Banana-Rum)
 * [Chicken Bake](https://github.com/TheMageBoy/Neuro21-Minecraft-Mod-Public/wiki/Chicken-Bake)
@@ -24,3 +24,19 @@ This will serve as public documentation of the Neuro21 Mod - Continued
 * [Spectacles](https://github.com/TheMageBoy/Neuro21-Minecraft-Mod-Public/wiki/Spectacles)
 * [Tin Can](https://github.com/TheMageBoy/Neuro21-Minecraft-Mod-Public/wiki/Tin-Can)
 * [Yellow Fruit Snack](https://github.com/TheMageBoy/Neuro21-Minecraft-Mod-Public/wiki/Yellow-Fruit-Snack)
+
+## Mobs
+* Neuro-sama
+* Vedal
+* Anny
+* Evil Neuro
+* Giga Vedal
+* Miyune
+* Camila
+* Filian
+* Human Vedal
+* Miniko
+* Ellie
+* Cerber
+* Koko
+* Crelly
