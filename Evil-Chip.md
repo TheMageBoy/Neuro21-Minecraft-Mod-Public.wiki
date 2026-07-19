@@ -16,7 +16,7 @@ Giving Vedal a Banana Rum has a 50% chance to grant a Evil Chip.
 
 An Evil Neuro will always drop an Evil Chip when she dies.
 
-A Vedal will drop a Evil Chip 1% of the time when he dies.
+A Vedal will drop an Evil Chip 1% of the time when he dies.
 
 ## Uses
 
