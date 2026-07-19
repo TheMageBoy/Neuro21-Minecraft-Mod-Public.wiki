@@ -14,6 +14,8 @@ Giving Vedal a Banana Rum has a 50% chance to grant a Neuro Chip.
 2 Neuro Chips may also be crafted using 1 Neuro Chip, 2 Oxidized Cut Copper Slabs, 1 Oxidized Cut Copper Stair, 1 Redstone Torch, 1 Redstone Repeater and 1 Comparator<br>
 <img src="https://github.com/TheMageBoy/Neuro21-Minecraft-Mod-Public/blob/main/mod_assets/recipes/crafting/neuro_chip_2.png" width="248">
 
+A Neuro-sama will always drop a GPS Module if they have one installed when she dies.
+
 ## Uses
 
 Used to Craft a Neuro-sama (Item)<br>
