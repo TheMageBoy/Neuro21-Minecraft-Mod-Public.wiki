@@ -3,7 +3,7 @@
 Yellow Fruit Snacks are a food item. It stacks up to 64. It was introduced in version 0.4.4 of the Mod.
 ## Obtaining
 
-4 Red Fruit Snacks may be crafted using 1 Glowberry, 1 Sugar, 1 Honey Bottle and 1 Yellow Dye. This recipe is shapeless.<br>
+4 Yellow Fruit Snacks may be crafted using 1 Glowberry, 1 Sugar, 1 Honey Bottle and 1 Yellow Dye. This recipe is shapeless.<br>
 <img src="https://github.com/TheMageBoy/Neuro21-Minecraft-Mod-Public/blob/main/mod_assets/recipes/crafting/yellow_fruit_snack.png" width="248">
 
 ## Uses
