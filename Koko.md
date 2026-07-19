@@ -1,6 +1,6 @@
 <img src="https://github.com/TheMageBoy/Neuro21-Minecraft-Mod-Public/blob/main/mod_assets/entities/koko.png" width="200">
 
-Koko is a neutral mob. She was introduced in version 0.4.5 of the Mod.
+Koko is a neutral mob. She was introduced in version 0.4.6 of the Mod.
 ## Spawn
 Koko can be spawned by using a Banana on a fully grown Cocoa Bean (5%).
 
