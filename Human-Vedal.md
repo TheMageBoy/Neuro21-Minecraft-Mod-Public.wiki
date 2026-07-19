@@ -1,6 +1,6 @@
 <img src="https://github.com/TheMageBoy/Neuro21-Minecraft-Mod-Public/blob/main/mod_assets/entities/human_vedal.png" width="200">
 
-Human Vedal is a neutral mob. He was introduced in version 0.4.0 of the Mod.
+Human Vedal is a neutral mob. He was introduced in version 0.4.3 of the Mod.
 ## Spawn
 Human Vedal can be spawned by transforming a Vedal using Programming Socks.
 
