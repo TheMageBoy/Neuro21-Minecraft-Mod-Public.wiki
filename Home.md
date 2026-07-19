@@ -27,17 +27,17 @@ This will serve as public documentation of the Neuro21 Mod - Continued
 * [Yellow Fruit Snack](https://github.com/TheMageBoy/Neuro21-Minecraft-Mod-Public/wiki/Yellow-Fruit-Snack)
 
 ## Mobs
-* Neuro-sama
-* Vedal
-* Anny
-* Evil Neuro
-* Giga Vedal
-* Miyune
-* Camila
-* Filian
-* Human Vedal
-* Miniko
-* Ellie
-* Cerber
-* Koko
-* Crelly
+* [Neuro-sama](https://github.com/TheMageBoy/Neuro21-Minecraft-Mod-Public/wiki/Neuro%E2%80%90sama)
+* [Vedal](https://github.com/TheMageBoy/Neuro21-Minecraft-Mod-Public/wiki/Vedal)
+* [Anny](https://github.com/TheMageBoy/Neuro21-Minecraft-Mod-Public/wiki/Anny)
+* [Evil Neuro](https://github.com/TheMageBoy/Neuro21-Minecraft-Mod-Public/wiki/Evil-Neuro)
+* [Giga Vedal](https://github.com/TheMageBoy/Neuro21-Minecraft-Mod-Public/wiki/Giga-Vedal)
+* [Miyune](https://github.com/TheMageBoy/Neuro21-Minecraft-Mod-Public/wiki/Miyune)
+* [Camila](https://github.com/TheMageBoy/Neuro21-Minecraft-Mod-Public/wiki/Camila)
+* [Filian](https://github.com/TheMageBoy/Neuro21-Minecraft-Mod-Public/wiki/Filian)
+* [Human Vedal](https://github.com/TheMageBoy/Neuro21-Minecraft-Mod-Public/wiki/Human-Vedal)
+* [Miniko](https://github.com/TheMageBoy/Neuro21-Minecraft-Mod-Public/wiki/Miniko)
+* [Ellie](https://github.com/TheMageBoy/Neuro21-Minecraft-Mod-Public/wiki/Ellie)
+* [Cerber](https://github.com/TheMageBoy/Neuro21-Minecraft-Mod-Public/wiki/Cerber)
+* [Koko](https://github.com/TheMageBoy/Neuro21-Minecraft-Mod-Public/wiki/Koko)
+* [Crelly](https://github.com/TheMageBoy/Neuro21-Minecraft-Mod-Public/wiki/Crelly)
