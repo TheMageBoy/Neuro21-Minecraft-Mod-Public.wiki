@@ -3,7 +3,7 @@
 Neurobread is a food item. It stacks up to 64. It was introduced in version 0.4.4 of the Mod.
 ## Obtaining
 
-A Neurobread may be smelted from a Neuro-sama (Item).<br>
+A Neurobread may be smelted or cooked over a campfire from a Neuro-sama (Item).<br>
 <img src="https://github.com/TheMageBoy/Neuro21-Minecraft-Mod-Public/blob/main/mod_assets/recipes/smelting/neuro_bread.png" width="248">
 
 ## Uses
