@@ -23,6 +23,6 @@ If given a Banana Rum, Vedal will drop a gift from the following pool:
 - Neuro Chip (50%)
 - Evil Chip (50%)
 
-Upon being attacked, she will fight back as well as nearby mob entities.
+Upon being attacked, he will fight back as well as nearby mod entities.
 
 Vedal will follow a player holding Banana Rum or a Chicken Bake.
