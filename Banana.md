@@ -6,7 +6,7 @@ Bananas are a food item. It stacks up to 64. It was introduced in version 0.4.3 
 
 Dropped by Jungle Leaves at a 0.5% Chance (<sup>1</sup>/<sub>200</sub>) upon decay or being broken.
 
-Koko will drops 1-4 Bananas on death with +1 maximum per level of looting.
+Koko will drop 1-4 Bananas on death with +1 maximum per level of looting.
 
 ## Uses
 
