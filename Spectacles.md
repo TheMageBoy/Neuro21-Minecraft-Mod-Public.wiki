@@ -1,6 +1,6 @@
 <img src="https://github.com/TheMageBoy/Neuro21-Minecraft-Mod-Public/blob/main/mod_assets/items/spectacles.png" width="48">
 
-Spectacles is a an armor item. It goes in the helmet slot. It was introduced in version 0.4.6 of the Mod.
+Spectacles are an armor item. It goes in the helmet slot. It was introduced in version 0.4.6 of the Mod.
 
 ## Obtaining
 
