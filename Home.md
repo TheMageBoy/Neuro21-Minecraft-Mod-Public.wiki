@@ -10,7 +10,7 @@ This will serve as public documentation of the Neuro21 Mod - Continued
 * [Evil Chip](https://github.com/TheMageBoy/Neuro21-Minecraft-Mod-Public/wiki/Evil-Chip)
 * [Evil Neuro](https://github.com/TheMageBoy/Neuro21-Minecraft-Mod-Public/wiki/Evil-Neuro-(Item))
 * [Fruit Snacks](https://github.com/TheMageBoy/Neuro21-Minecraft-Mod-Public/wiki/Fruit-Snacks)
-* Gold Star
+* [Gold Star](https://github.com/TheMageBoy/Neuro21-Minecraft-Mod-Public/wiki/Gold-Star)
 * [GPS Module](https://github.com/TheMageBoy/Neuro21-Minecraft-Mod-Public/wiki/GPS-Module)
 * [Green Fruit Snack](https://github.com/TheMageBoy/Neuro21-Minecraft-Mod-Public/wiki/Green-Fruit-Snack)
 * Heart
