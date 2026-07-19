@@ -17,7 +17,7 @@ Neuro-sama will wander around randomly.
 
 If she comes into contact with a Chicken or a Frog, she will wear it on her head.
 
-Upon being attacked, she will fight back as well as nearby mob entities.
+Upon being attacked, she will fight back as well as nearby mod entities.
 
 Neuro-sama will follow a player holding Cookies.
 
