@@ -1,6 +1,6 @@
 <img src="https://github.com/TheMageBoy/Neuro21-Minecraft-Mod-Public/blob/main/mod_assets/items/pepper_soft_drink.png" width="48">
 
-Dr. Pepper is a drink item. They stack up to 64. They were introduced in version 0.4.6 of the Mod. When drank or used, a Tin Can is returned to the player.
+Dr. Pepper is a drink item. It stacks up to 64. It was introduced in version 0.4.6 of the Mod. When drank or used, a Tin Can is returned to the player.
 
 ## Obtaining
 
