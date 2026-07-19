@@ -1,6 +1,6 @@
 <img src="https://github.com/TheMageBoy/Neuro21-Minecraft-Mod-Public/blob/main/mod_assets/items/evil_chip.png" width="48">
 
-Evil Chips are a crafting item. They stack up to 64. They were introduced in version 0.4.6 of the Mod.
+Evil Chips are a crafting item. It stacks up to 64. It was introduced in version 0.4.6 of the Mod.
 
 ## Obtaining
 
