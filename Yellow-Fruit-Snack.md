@@ -8,3 +8,5 @@ Yellow Fruit Snacks are a food item. It stacks up to 64. It was introduced in ve
 
 ## Uses
 Can be eaten to restore 1 Hunger (<img src="https://minecraft.wiki/images/Half_Hunger_%28icon%29.png" width="12">) and 0.2 Hunger Saturation. It grants the Speed effect for 5 Seconds. 
+
+When held in hand, nearby Filian will follow the Player.
