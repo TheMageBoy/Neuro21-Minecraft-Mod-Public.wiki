@@ -20,7 +20,7 @@ This will serve as public documentation of the Neuro21 Mod - Continued
 * [Pink Balloon](https://github.com/TheMageBoy/Neuro21-Minecraft-Mod-Public/wiki/Pink-Balloon)
 * [Programming Socks](https://github.com/TheMageBoy/Neuro21-Minecraft-Mod-Public/wiki/Programming-Socks)
 * [Red Fruit Snack](https://github.com/TheMageBoy/Neuro21-Minecraft-Mod-Public/wiki/Red-Fruit-Snack)
-* Rubber Bone
+* [Rubber Bone](https://github.com/TheMageBoy/Neuro21-Minecraft-Mod-Public/wiki/Rubber-Bone)
 * [Spectacles](https://github.com/TheMageBoy/Neuro21-Minecraft-Mod-Public/wiki/Spectacles)
 * [Tin Can](https://github.com/TheMageBoy/Neuro21-Minecraft-Mod-Public/wiki/Tin-Can)
 * [Yellow Fruit Snack](https://github.com/TheMageBoy/Neuro21-Minecraft-Mod-Public/wiki/Yellow-Fruit-Snack)
