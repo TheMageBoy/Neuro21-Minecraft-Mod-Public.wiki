@@ -9,7 +9,7 @@ Miniko can be spawned by transforming a Persian Tamed Cat using Spectacles or br
 - Raw Cod or Salmon (0-3) <sup>+1 Max</sup>/<sub>Looting Lv.</sub>
 
 ## Behaviors
-Filian will wander around randomly, if there is a Neuro-sama, Miniko may attempt to follow her.
+Ellie will wander around randomly, if there is a Neuro-sama, Miniko may attempt to follow her.
 
 Upon being attacked, she will fight back as well as nearby mod entities.
 
