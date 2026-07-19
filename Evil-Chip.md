@@ -1,0 +1,20 @@
+<img src="https://github.com/TheMageBoy/Neuro21-Minecraft-Mod-Public/blob/main/mod_assets/items/evil_chip.png" width="48">
+
+Evil Chips are a crafting item. They stack up to 64. They were introduced in version 0.4.6 of the Mod.
+
+## Obtaining
+
+Giving Vedal a Chicken Bake has a 5% chance to grant a Evil Chip.
+
+Giving Vedal a Banana Rum has a 50% chance to grant a Evil Chip.
+
+2 Evil Chips may be crafted using 1 Evil Chip, 3 Iron ingots, 1 Redstone Torch, 1 Redstone Repeater and 1 Comparator<br>
+<img src="https://github.com/TheMageBoy/Neuro21-Minecraft-Mod-Public/blob/main/mod_assets/recipes/crafting/evil_chip.png" width="248">
+
+2 Evil Chips may also be crafted using 1 Evil Chip, 2 Oxidized Cut Copper Slabs, 1 Oxidized Cut Copper Stair, 1 Redstone Torch, 1 Redstone Repeater and 1 Comparator<br>
+<img src="https://github.com/TheMageBoy/Neuro21-Minecraft-Mod-Public/blob/main/mod_assets/recipes/crafting/evil_chip_2.png" width="248">
+
+## Uses
+
+Used to Craft an Evil Neuro (Item)<br>
+<img src="https://github.com/TheMageBoy/Neuro21-Minecraft-Mod-Public/blob/main/mod_assets/recipes/crafting/evil_neuro.png" width="248">
