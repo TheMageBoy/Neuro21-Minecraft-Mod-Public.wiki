@@ -16,6 +16,8 @@ Giving Vedal a Banana Rum has a 50% chance to grant a Neuro Chip.
 
 A Neuro-sama will always drop a Neuro Chip when she dies.
 
+A Vedal will drop a Neuro Chip 1% of the time when he dies.
+
 ## Uses
 
 Used to Craft a Neuro-sama (Item)<br>
