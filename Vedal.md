@@ -2,7 +2,7 @@
 
 Vedal is a neutral mob. He was introduced in version 0.1.0 of the Mod.
 ## Spawn
-Vedal can be spawned with an Item of the same name.
+Vedal can be spawned by transforming a Turtle using a Banana Rum.
 
 ## Drops
 - Kelp (0-3) <sup>+1 Max</sup>/<sub>Looting Lv.</sub>
