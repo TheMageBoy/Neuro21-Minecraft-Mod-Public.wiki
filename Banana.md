@@ -1,6 +1,6 @@
 <img src="https://github.com/TheMageBoy/Neuro21-Minecraft-Mod-Public/blob/main/mod_assets/items/banana.png" width="48">
 
-Bananas are a food item. They stack up to 64. They were introduced in version 0.4.3 of the Mod.
+Bananas are a food item. It stacks up to 64. It was introduced in version 0.4.3 of the Mod.
 
 ## Obtaining
 
