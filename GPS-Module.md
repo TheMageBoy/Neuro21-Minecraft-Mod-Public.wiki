@@ -1,6 +1,6 @@
 <img src="https://github.com/TheMageBoy/Neuro21-Minecraft-Mod-Public/blob/main/mod_assets/items/gps_addon.png" width="48">
 
-GPS Modules are a crafting item. They stack up to 64. They were introduced in version 0.4.6 of the Mod.
+GPS Modules are a crafting item. It stacks up to 64. It was introduced in version 0.4.6 of the Mod.
 
 ## Obtaining
 
