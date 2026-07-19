@@ -11,6 +11,6 @@ Anny can be spawned by transforming a Red Fox using a Gold Star.
 ## Behaviors
 Anny will wander around randomly.
 
-Upon being attacked, she will fight back as well as nearby mob entities.
+Upon being attacked, she will fight back as well as nearby mod entities.
 
 Anny will follow a player holding Sweet Berries
