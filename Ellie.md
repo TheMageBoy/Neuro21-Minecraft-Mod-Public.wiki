@@ -1,4 +1,4 @@
-<img src="https://github.com/TheMageBoy/Neuro21-Minecraft-Mod-Public/blob/main/mod_assets/entities/miniko.png" width="200">
+<img src="https://github.com/TheMageBoy/Neuro21-Minecraft-Mod-Public/blob/main/mod_assets/entities/ellie_minibot.png" width="200">
 
 Ellie is a neutral mob. She was introduced in version 0.4.5 of the Mod.
 ## Spawn
