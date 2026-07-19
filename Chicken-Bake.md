@@ -1,6 +1,6 @@
 <img src="https://github.com/TheMageBoy/Neuro21-Minecraft-Mod-Public/blob/main/mod_assets/items/chicken_bake.png" width="48">
 
-Chicken Bake is a food item. They stack up to 64. They were introduced in version 0.4.6 of the Mod.
+Chicken Bake is a food item. It stacks up to 64. It was introduced in version 0.4.6 of the Mod.
 ## Obtaining
 
 2 Chicken Bakes may be crafted using 1 Cooked Chicken and 2 Bread. This recipe is shapeless.<br>
