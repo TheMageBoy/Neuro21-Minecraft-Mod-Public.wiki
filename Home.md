@@ -13,7 +13,7 @@ This will serve as public documentation of the Neuro21 Mod - Continued
 * [Gold Star](https://github.com/TheMageBoy/Neuro21-Minecraft-Mod-Public/wiki/Gold-Star)
 * [GPS Module](https://github.com/TheMageBoy/Neuro21-Minecraft-Mod-Public/wiki/GPS-Module)
 * [Green Fruit Snack](https://github.com/TheMageBoy/Neuro21-Minecraft-Mod-Public/wiki/Green-Fruit-Snack)
-* Heart
+* [Heart](https://github.com/TheMageBoy/Neuro21-Minecraft-Mod-Public/wiki/Heart)
 * [Neuro-sama](https://github.com/TheMageBoy/Neuro21-Minecraft-Mod-Public/wiki/Neuro%E2%80%90sama-(Item))
 * [Neurobread](https://github.com/TheMageBoy/Neuro21-Minecraft-Mod-Public/wiki/Neurobread)
 * [Neuro Chip](https://github.com/TheMageBoy/Neuro21-Minecraft-Mod-Public/wiki/Neuro-Chip)
