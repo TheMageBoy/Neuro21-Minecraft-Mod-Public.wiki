@@ -1,6 +1,6 @@
 <img src="https://github.com/TheMageBoy/Neuro21-Minecraft-Mod-Public/blob/main/mod_assets/items/neuro_sama.png" width="48">
 
-Neuro-sama is an item which has the same name as a mob. They stack up to 64. They were introduced in version 0.4.5 of the Mod.
+Neuro-sama is an item which has the same name as a mob. It stacks up to 64. It was introduced in version 0.4.4 of the Mod.
 
 ## Obtaining
 
