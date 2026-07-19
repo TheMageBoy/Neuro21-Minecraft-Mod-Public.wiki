@@ -1,6 +1,6 @@
 <img src="https://github.com/TheMageBoy/Neuro21-Minecraft-Mod-Public/blob/main/mod_assets/items/banana_rum.png" width="48">
 
-Banana Rum is a drink item. It stacks up to 64. It was introduced in version 0.4.6 of the Mod. When drank or used, a Tankard is returned to the player.
+Banana Rum is a drink item. It stacks up to 64. It was introduced in version 0.4.3 of the Mod. When drank or used, a Tankard is returned to the player.
 
 ## Obtaining
 
