@@ -1,6 +1,6 @@
 <img src="https://github.com/TheMageBoy/Neuro21-Minecraft-Mod-Public/blob/main/mod_assets/entities/crelly.png" width="200">
 
-Crelly is a neutral mob. She was introduced in version 0.4.3 of the Mod.
+Crelly is a neutral mob. She was introduced in version 0.4.6 of the Mod.
 ## Spawn
 Crelly can be spawned by transforming a Mooshroom using a Dr. Pepper.
 
