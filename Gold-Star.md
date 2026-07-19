@@ -10,3 +10,5 @@ A Gold Star may be crafted using 1 End Crystal and 4 Gold Nuggets<br>
 ## Uses
 Used to Craft Enchanted Golden Apples<br>
 <img src="https://github.com/TheMageBoy/Neuro21-Minecraft-Mod-Public/blob/main/mod_assets/recipes/crafting/enchanted_golden_apple.png" width="248">
+
+Can be used on a Red Fox to Convert it into an Anny
