@@ -9,17 +9,17 @@ This will serve as public documentation of the Neuro21 Mod - Continued
 * [Dr. Pepper](https://github.com/TheMageBoy/Neuro21-Minecraft-Mod-Public/wiki/Dr.-Pepper)
 * [Evil Chip](https://github.com/TheMageBoy/Neuro21-Minecraft-Mod-Public/wiki/Evil-Chip)
 * [Evil Neuro](https://github.com/TheMageBoy/Neuro21-Minecraft-Mod-Public/wiki/Evil-Neuro-(Item))
-* Fruit Snacks
+* [Fruit Snacks](https://github.com/TheMageBoy/Neuro21-Minecraft-Mod-Public/wiki/Fruit-Snacks)
 * Gold Star
-* GPS Module
-* Green Fruit Snack
+* [GPS Module](https://github.com/TheMageBoy/Neuro21-Minecraft-Mod-Public/wiki/GPS-Module)
+* [Green Fruit Snack](https://github.com/TheMageBoy/Neuro21-Minecraft-Mod-Public/wiki/Green-Fruit-Snack)
 * Heart
 * [Neuro-sama](https://github.com/TheMageBoy/Neuro21-Minecraft-Mod-Public/wiki/Neuro%E2%80%90sama-(Item))
-* Neuro Bread
+* [Neurobread](https://github.com/TheMageBoy/Neuro21-Minecraft-Mod-Public/wiki/Neurobread)
 * [Neuro Chip](https://github.com/TheMageBoy/Neuro21-Minecraft-Mod-Public/wiki/Neuro-Chip)
-* Pink Balloon
+* [Pink Balloon](https://github.com/TheMageBoy/Neuro21-Minecraft-Mod-Public/wiki/Pink-Balloon)
 * Programming Socks
-* Red Fruit Snack
+* [Red Fruit Snack](https://github.com/TheMageBoy/Neuro21-Minecraft-Mod-Public/wiki/Red-Fruit-Snack)
 * Spectacles
 * Tin Can
-* Yellow Fruit Snack
+* [Yellow Fruit Snack](https://github.com/TheMageBoy/Neuro21-Minecraft-Mod-Public/wiki/Yellow-Fruit-Snack)
