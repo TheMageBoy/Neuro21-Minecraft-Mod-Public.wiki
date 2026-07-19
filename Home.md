@@ -23,6 +23,7 @@ This will serve as public documentation of the Neuro21 Mod - Continued
 * [Rubber Bone](https://github.com/TheMageBoy/Neuro21-Minecraft-Mod-Public/wiki/Rubber-Bone)
 * [Spectacles](https://github.com/TheMageBoy/Neuro21-Minecraft-Mod-Public/wiki/Spectacles)
 * [Tin Can](https://github.com/TheMageBoy/Neuro21-Minecraft-Mod-Public/wiki/Tin-Can)
+* [Turtle Soup](https://github.com/TheMageBoy/Neuro21-Minecraft-Mod-Public/wiki/Turtle-Soup)
 * [Yellow Fruit Snack](https://github.com/TheMageBoy/Neuro21-Minecraft-Mod-Public/wiki/Yellow-Fruit-Snack)
 
 ## Mobs
