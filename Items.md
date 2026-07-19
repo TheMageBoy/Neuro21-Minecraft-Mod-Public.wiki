@@ -1,10 +1,10 @@
 List of Mod Items  (Alphabetically)
 
-* Banana
+* [Banana](https://github.com/TheMageBoy/Neuro21-Minecraft-Mod-Public/wiki/Banana)
 * Banana Rum
 * Chicken Bake
-* Dr. Pepper
-* Evil Chip
+* [Dr. Pepper](https://github.com/TheMageBoy/Neuro21-Minecraft-Mod-Public/wiki/Dr.-Pepper)
+* [Evil Chip](https://github.com/TheMageBoy/Neuro21-Minecraft-Mod-Public/wiki/Evil-Chip)
 * Evil Neuro (Item)
 * Fruit Snacks
 * Gold Star
@@ -13,7 +13,7 @@ List of Mod Items  (Alphabetically)
 * Heart
 * Neuro-sama (Item)
 * Neuro Bread
-* Neuro Chip
+* [Neuro Chip](https://github.com/TheMageBoy/Neuro21-Minecraft-Mod-Public/wiki/Neuro-Chip)
 * Pink Balloon
 * Programming Socks
 * Red Fruit Snack
