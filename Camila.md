@@ -2,7 +2,7 @@
 
 Camila is a neutral mob. She was introduced in version 0.4.4 of the Mod.
 ## Spawn
-Camila can be spawned by transforming a Bat using a Pink Balloon.
+Camila can be spawned by transforming a Bat using a [Pink Balloon](https://github.com/TheMageBoy/Neuro21-Minecraft-Mod-Public/wiki/Pink-Balloon).
 
 ## Drops
 - Tropical Fish (0-3) <sup>+1 Max</sup>/<sub>Looting Lv.</sub>
