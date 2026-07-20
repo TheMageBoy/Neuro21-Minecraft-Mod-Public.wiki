@@ -4,7 +4,7 @@ Evil Neuro is an item which has the same name as a mob. It stacks up to 64. It w
 
 ## Obtaining
 
-An Evil Neuro may be crafted using 1 Evil Chip, 1 Observer, 1 Armor Stand, 1 Piston and 1 pair of Iron Boots<br>
+An Evil Neuro may be crafted using 1 [Evil Chip](https://github.com/TheMageBoy/Neuro21-Minecraft-Mod-Public/wiki/Evil-Chip), 1 Observer, 1 Armor Stand, 1 Piston and 1 pair of Iron Boots<br>
 <img src="https://github.com/TheMageBoy/Neuro21-Minecraft-Mod-Public/blob/main/mod_assets/recipes/crafting/evil_neuro.png" width="248">
 
 ## Uses
