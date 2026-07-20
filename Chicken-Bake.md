@@ -14,5 +14,5 @@ When held in hand, nearby Vedals will follow the Player.
 Can be used on [Vedal](https://github.com/TheMageBoy/Neuro21-Minecraft-Mod-Public/wiki/Vedal) to grant a random gift:
 * Kelp (60%)
 * Cookie (30%)
-* Neuro Chip (5%)
-* Evil Chip (5%)
+* [Neuro Chip](https://github.com/TheMageBoy/Neuro21-Minecraft-Mod-Public/wiki/Neuro-Chip) (5%)
+* [Evil Chip](https://github.com/TheMageBoy/Neuro21-Minecraft-Mod-Public/wiki/Evil-Chip) (5%)
