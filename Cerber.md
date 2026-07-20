@@ -2,7 +2,7 @@
 
 Cerber is a neutral mob. She was introduced in version 0.4.5 of the Mod.
 ## Spawn
-Cerber can be spawned by transforming a Tamed Dog using a Rubber Bone.
+Cerber can be spawned by transforming a Tamed Dog using a [Rubber Bone](https://github.com/TheMageBoy/Neuro21-Minecraft-Mod-Public/wiki/Rubber-Bone).
 
 ## Drops
 - Blaze Powder (5%)
