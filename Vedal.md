@@ -26,3 +26,5 @@ If given a Banana Rum, Vedal will drop a gift from the following pool:
 Upon being attacked, he will fight back as well as nearby mod entities.
 
 Vedal will follow a player holding Banana Rum or a Chicken Bake.
+
+The entities 'Human Vedal' and 'Giga Vedal' inherit this mob's Behaviors so they should act exactly the same, don't worry about keeping a base form Vedal around if not wanted.
