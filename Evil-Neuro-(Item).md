@@ -9,4 +9,4 @@ An Evil Neuro may be crafted using 1 [Evil Chip](https://github.com/TheMageBoy/N
 
 ## Uses
 
-When used on the ground, a mob with the same name (Evil Neuro) will spawn at that location
+When used on the ground, a mob with the same name ([Evil Neuro](https://github.com/TheMageBoy/Neuro21-Minecraft-Mod-Public/wiki/Evil-Neuro)) will spawn at that location
