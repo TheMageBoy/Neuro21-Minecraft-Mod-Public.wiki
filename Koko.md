@@ -14,4 +14,4 @@ Koko will wander around randomly.
 
 Upon being attacked, she will fight back as well as nearby mod entities.
 
-Koko will follow a player holding Bananas.
+Koko will follow a player holding [Bananas](https://github.com/TheMageBoy/Neuro21-Minecraft-Mod-Public/wiki/Banana).
