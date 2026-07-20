@@ -2,7 +2,7 @@
 
 Giga Vedal is a neutral mob. He was introduced in version 0.4.0 of the Mod.
 ## Spawn
-Giga Vedal can be spawned by transforming a Vedal using [Turtle Soup](https://github.com/TheMageBoy/Neuro21-Minecraft-Mod-Public/wiki/Turtle-Soup) or Striking Vedal with Lightning.
+Giga Vedal can be spawned by transforming a [Vedal](https://github.com/TheMageBoy/Neuro21-Minecraft-Mod-Public/wiki/Vedal) using [Turtle Soup](https://github.com/TheMageBoy/Neuro21-Minecraft-Mod-Public/wiki/Turtle-Soup) or Striking Vedal with Lightning.
 
 ## Drops
 - Kelp (0-3) <sup>+1 Max</sup>/<sub>Looting Lv.</sub>
