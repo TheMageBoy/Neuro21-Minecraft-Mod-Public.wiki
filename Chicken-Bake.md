@@ -11,7 +11,7 @@ Can be eaten to restore 7 Hunger (<img src="https://minecraft.wiki/images/Half_H
 
 When held in hand, nearby Vedals will follow the Player.
 
-Can be used on Vedal to grant a random gift:
+Can be used on [Vedal](https://github.com/TheMageBoy/Neuro21-Minecraft-Mod-Public/wiki/Vedal) to grant a random gift:
 * Kelp (60%)
 * Cookie (30%)
 * Neuro Chip (5%)
