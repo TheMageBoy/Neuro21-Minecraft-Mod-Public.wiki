@@ -6,6 +6,7 @@ Filian can be spawned by transforming a Snow Fox using Fruit Snacks.
 
 ## Drops
 - Red Fruit Snack (0-2) <sup>+1 Max</sup>/<sub>Looting Lv.</sub>
+- Red Fruit Snack (0-2) <sup>+1 Max</sup>/<sub>Looting Lv.</sub>
 
 ## Behaviors
 Filian will wander around randomly.
