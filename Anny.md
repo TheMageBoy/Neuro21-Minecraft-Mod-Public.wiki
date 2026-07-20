@@ -2,10 +2,10 @@
 
 Anny is a neutral mob. She was introduced in version 0.4.3 of the Mod.
 ## Spawn
-Anny can be spawned by transforming a Red Fox using a Gold Star.
+Anny can be spawned by transforming a Red Fox using a [Gold Star](https://github.com/TheMageBoy/Neuro21-Minecraft-Mod-Public/wiki/Gold-Star).
 
 ## Drops
-- Gold Star
+- [Gold Star](https://github.com/TheMageBoy/Neuro21-Minecraft-Mod-Public/wiki/Gold-Star)
 - Random Dye (0-3) <sup>+1 Max</sup>/<sub>Looting Lv.</sub>
 
 ## Behaviors
