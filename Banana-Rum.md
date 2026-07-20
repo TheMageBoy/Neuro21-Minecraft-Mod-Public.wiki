@@ -14,7 +14,7 @@ Can be used on a Turtle to Convert it into a [Vedal](https://github.com/TheMageB
 
 When held in hand, nearby Vedals will follow the Player.
 
-Can be used on a [Vedal](https://github.com/TheMageBoy/Neuro21-Minecraft-Mod-Public/wiki/Vedal) to grant a random gift:
+Can be used on a Vedal to grant a random gift:
 * [Neuro Chip](https://github.com/TheMageBoy/Neuro21-Minecraft-Mod-Public/wiki/Neuro-Chip) (50%)
 * [Evil Chip](https://github.com/TheMageBoy/Neuro21-Minecraft-Mod-Public/wiki/Evil-Chip) (50%)
 
